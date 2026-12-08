@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:10:03.301Z",
+  "updatedAt": "2026-12-08T19:53:21.187Z",
   "articles": [
     {
       "title": "The demand for frontier intelligence",
@@ -3270,14 +3270,6 @@
       "category": "Enterprise AI",
       "date": "Dec 09, 2025",
       "titleJa": "2026年、企業はどのようにAIエージェントを構築するか"
-    },
-    {
-      "title": "How Anthropic's legal team cut review times from days to hours with Claude",
-      "link": "https://claude.com/blog/how-anthropic-uses-claude-legal",
-      "source": "Claude",
-      "category": "Enterprise AI",
-      "date": "Dec 08, 2025",
-      "titleJa": "Anthropicのリーガルチームは、クロードを使用することで、レビュー時間を数日から数時間に短縮した。"
     }
   ]
 }
