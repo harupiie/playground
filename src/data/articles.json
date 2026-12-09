@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:53:21.187Z",
+  "updatedAt": "2026-12-09T22:55:09.743Z",
   "articles": [
     {
       "title": "The demand for frontier intelligence",
@@ -3262,14 +3262,6 @@
       "source": "Cursor",
       "category": "Product",
       "titleJa": "デバッグモードの導入ランタイムログを持つエージェント"
-    },
-    {
-      "title": "How enterprises are building AI agents in 2026",
-      "link": "https://claude.com/blog/how-enterprises-are-building-ai-agents-in-2026",
-      "source": "Claude",
-      "category": "Enterprise AI",
-      "date": "Dec 09, 2025",
-      "titleJa": "2026年、企業はどのようにAIエージェントを構築するか"
     }
   ]
 }
