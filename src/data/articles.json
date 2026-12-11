@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T22:55:09.743Z",
+  "updatedAt": "2026-12-11T00:50:52.070Z",
   "articles": [
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI",
+      "category": "Research",
+      "titleJa": "AIを用いた分子構造の再構築"
+    },
     {
       "title": "The demand for frontier intelligence",
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -3230,38 +3238,6 @@
       "category": "Enterprise AI",
       "date": "Dec 12, 2025",
       "titleJa": "クロードをより優れた電気エンジニアに"
-    },
-    {
-      "title": "Introducing GPT-5.2",
-      "link": "https://openai.com/index/introducing-gpt-5-2",
-      "date": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Product",
-      "titleJa": "GPT-5.2のご紹介"
-    },
-    {
-      "title": "The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora",
-      "link": "https://openai.com/index/disney-sora-agreement",
-      "date": "Thu, 11 Dec 2025 00:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Product",
-      "titleJa": "ウォルト・ディズニー・カンパニーとOpenAIが、愛されるキャラクターをSoraに登場させる画期的な合意に達した。"
-    },
-    {
-      "title": "A visual editor for the Cursor Browser",
-      "link": "https://cursor.com/blog/browser-visual-editor",
-      "date": "2025-12-11T00:00:00.000Z",
-      "source": "Cursor",
-      "category": "Product",
-      "titleJa": "カーソルブラウザ用のビジュアルエディタ"
-    },
-    {
-      "title": "Introducing Debug Mode: Agents with runtime logs",
-      "link": "https://cursor.com/blog/debug-mode",
-      "date": "2025-12-10T00:00:00.000Z",
-      "source": "Cursor",
-      "category": "Product",
-      "titleJa": "デバッグモードの導入ランタイムログを持つエージェント"
     }
   ]
 }
