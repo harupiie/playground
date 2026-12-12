@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T00:50:52.070Z",
+  "updatedAt": "2026-12-12T00:57:37.665Z",
   "articles": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "source": "OpenAI",
+      "category": "Product",
+      "titleJa": "GPT-6.3 Astraのご紹介"
+    },
     {
       "title": "Reconstructing molecular structures with AI",
       "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -3230,14 +3238,6 @@
       "source": "OpenAI",
       "category": "Product",
       "titleJa": "新しいChatGPTイメージはこちら"
-    },
-    {
-      "title": "Making Claude a better electrical engineer",
-      "link": "https://claude.com/blog/making-claude-a-better-electrical-engineer",
-      "source": "Claude",
-      "category": "Enterprise AI",
-      "date": "Dec 12, 2025",
-      "titleJa": "クロードをより優れた電気エンジニアに"
     }
   ]
 }
