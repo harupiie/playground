@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-13T23:19:16.459Z",
+  "updatedAt": "2026-12-15T04:13:56.393Z",
   "articles": [
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI",
+      "category": "Product",
+      "titleJa": "スカイダイブをご紹介"
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
