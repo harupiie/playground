@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T04:13:56.393Z",
+  "updatedAt": "2026-12-16T03:19:28.767Z",
   "articles": [
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI",
+      "category": "Research",
+      "titleJa": "ダイナミック・ウィアード・マシン・プログラミング"
+    },
     {
       "title": "Meet Skydive",
       "link": "https://openai.com/index/meet-skydive",
@@ -3238,14 +3246,6 @@
       "source": "OpenAI",
       "category": "Research",
       "titleJa": "生物学研究を加速させるAIの能力を測る"
-    },
-    {
-      "title": "Introducing ChatGPT Images and GPT‑Image‑1.5",
-      "link": "https://openai.com/index/new-chatgpt-images-is-here",
-      "date": "Tue, 16 Dec 2025 00:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Product",
-      "titleJa": "新しいChatGPTイメージはこちら"
     }
   ]
 }
