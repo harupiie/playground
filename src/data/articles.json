@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:19:28.767Z",
+  "updatedAt": "2026-12-16T18:31:18.233Z",
   "articles": [
     {
       "title": "Dynamic Weird Machine Programming",
@@ -3230,22 +3230,6 @@
       "source": "OpenAI",
       "category": "Product",
       "titleJa": "開発者がChatGPTにアプリを投稿できるようになりました"
-    },
-    {
-      "title": "Evaluating AI’s ability to perform scientific research tasks",
-      "link": "https://openai.com/index/frontierscience",
-      "date": "Tue, 16 Dec 2025 09:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Research",
-      "titleJa": "科学研究タスクを遂行するAIの能力を評価する"
-    },
-    {
-      "title": "Measuring AI’s capability to accelerate biological research",
-      "link": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
-      "date": "Tue, 16 Dec 2025 08:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Research",
-      "titleJa": "生物学研究を加速させるAIの能力を測る"
     }
   ]
 }
