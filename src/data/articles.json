@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:31:18.233Z",
+  "updatedAt": "2026-12-17T14:44:56.745Z",
   "articles": [
     {
       "title": "Dynamic Weird Machine Programming",
@@ -3222,14 +3222,6 @@
       "category": "Agents",
       "date": "Dec 18, 2025",
       "titleJa": "組織、パートナー、エコシステムのためのスキル"
-    },
-    {
-      "title": "Developers can now submit apps to ChatGPT",
-      "link": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
-      "date": "Wed, 17 Dec 2025 00:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Product",
-      "titleJa": "開発者がChatGPTにアプリを投稿できるようになりました"
     }
   ]
 }
