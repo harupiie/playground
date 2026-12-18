@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:44:56.745Z",
+  "updatedAt": "2026-12-18T14:30:03.121Z",
   "articles": [
     {
       "title": "Dynamic Weird Machine Programming",
@@ -3198,30 +3198,6 @@
       "source": "Cursor",
       "category": "Company",
       "titleJa": "グラファイトがカーソルに加入"
-    },
-    {
-      "title": "Evaluating chain-of-thought monitorability",
-      "link": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
-      "date": "Thu, 18 Dec 2025 12:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Research",
-      "titleJa": "思考連鎖の監視可能性の評価"
-    },
-    {
-      "title": "Introducing GPT-5.2-Codex",
-      "link": "https://openai.com/index/introducing-gpt-5-2-codex",
-      "date": "Thu, 18 Dec 2025 00:00:00 GMT",
-      "source": "OpenAI",
-      "category": "Product",
-      "titleJa": "GPT-5.2-コーデックスのご紹介"
-    },
-    {
-      "title": "Skills for organizations, partners, the ecosystem",
-      "link": "https://claude.com/blog/organization-skills-and-directory",
-      "source": "Claude",
-      "category": "Agents",
-      "date": "Dec 18, 2025",
-      "titleJa": "組織、パートナー、エコシステムのためのスキル"
     }
   ]
 }
