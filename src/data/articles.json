@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T15:24:48.328Z",
+  "updatedAt": "2026-12-23T15:21:17.438Z",
   "articles": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "source": "OpenAI",
+      "category": "Product",
+      "titleJa": "金融サービス向けの新ChatGPTは、GPT-6.3 Astraによりさらに賢くなりました"
+    },
     {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
