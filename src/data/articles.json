@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T15:21:17.438Z",
+  "updatedAt": "2026-12-24T15:14:24.979Z",
   "articles": [
+    {
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI",
+      "category": "Research",
+      "titleJa": "世界を生き生きと表現する"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
